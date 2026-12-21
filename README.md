@@ -2,7 +2,7 @@
 
 ### 🚀 MERN Stack Developer | Full Stack Developer | MCA Graduate
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Building+Modern+Web+Applications;React.js+%7C+Node.js+%7C+Express.js;MongoDB+%7C+JavaScript+%7C+SQL](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+my+GitHub+Profile!;Building+Modern+Web+Applications;React.js+%7C+Node.js+%7C+Express.js;MongoDB+%7C+JavaScript+%7C+SQL)" alt="Typing SVG" />
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Building+Modern+Web+Applications;React.js+%7C+Node.js+%7C+Express.js;MongoDB+%7C+JavaScript+%7C+SQL](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+my+GitHub+Profile!;Building+Modern+Web+Applications;React.js+%7C+Node.js+%7C+Express.js;MongoDB+%7C+JavaScript+%7C+SQL)" alt="Typing SVG" /> \</p>
 
 ---
 
@@ -26,25 +26,25 @@ I enjoy working on both frontend and backend development, creating REST APIs, ma
 ### Frontend Development
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind](https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind](https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind)" />
 \</p>
 
 ### Backend Development
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" />
 \</p>
 
 ### Database
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=mongodb,mysql](https://skillicons.dev/icons?i=mongodb,mysql)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql](https://skillicons.dev/icons?i=mongodb,mysql)" />
 \</p>
 
 ### Tools & Technologies
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=vscode,postman,git,github,npm](https://skillicons.dev/icons?i=vscode,postman,git,github,npm)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=vscode,postman,git,github,npm](https://skillicons.dev/icons?i=vscode,postman,git,github,npm)" />
 \</p>
 
 ---
@@ -53,7 +53,7 @@ I enjoy working on both frontend and backend development, creating REST APIs, ma
 
 ### 1. FullStack App
 
-**Full Stack Application using React and Node.js.**
+Full Stack Application using React and Node.js.
 
 - Frontend development with React.
 - Backend development using Node.js.
@@ -63,7 +63,7 @@ I enjoy working on both frontend and backend development, creating REST APIs, ma
 
 ### 2. Express MongoDB
 
-**Backend application built using Node.js, Express.js and MongoDB.**
+Backend application built using Node.js, Express.js and MongoDB.
 
 - User registration and login.
 - JWT authentication and authorization.
@@ -77,9 +77,14 @@ I enjoy working on both frontend and backend development, creating REST APIs, ma
 
 ## 📊 GitHub Statistics
 
-\<p align="center"> \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=sabyasachipattnayak&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=sabyasachipattnayak\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics" /> \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sabyasachipattnayak&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sabyasachipattnayak\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages" /> \</p>
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=sabyasachipattnayak&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=sabyasachipattnayak\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sabyasachipattnayak&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sabyasachipattnayak\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages" />
+\</p>
 
-\<p align="center"> \<img src="[https://streak-stats.demolab.com?user=sabyasachipattnayak&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=sabyasachipattnayak\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=sabyasachipattnayak&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=sabyasachipattnayak\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" />
+\</p>
 
 ---
 
@@ -96,7 +101,14 @@ I enjoy working on both frontend and backend development, creating REST APIs, ma
 
 ## 🤝 Connect With Me
 
-\<p> \<a href="[https://www.linkedin.com/in/Sabyasachi-pattnayak/](https://www.linkedin.com/in/Sabyasachi-pattnayak/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" /> \</a> \<a href="[https://github.com/sabyasachipattnayak](https://github.com/sabyasachipattnayak)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" /> \</a> \</p>
+\<p>
+&#x20; \<a href="[https://www.linkedin.com/in/Sabyasachi-pattnayak/](https://www.linkedin.com/in/Sabyasachi-pattnayak/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/sabyasachipattnayak](https://github.com/sabyasachipattnayak)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" />
+&#x20; \</a>
+\</p>
 
 ---
 
@@ -107,3 +119,4 @@ I enjoy working on both frontend and backend development, creating REST APIs, ma
 \<p align="center">
 &#x20; ⭐ Thanks for visiting my GitHub profile!
 \</p>
+
