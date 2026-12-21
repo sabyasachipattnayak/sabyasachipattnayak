@@ -1,8 +1,9 @@
+
 # 👋 Hi, I'm Sabyasachi Pattnayak
 
 ### 🚀 MERN Stack Developer | Full Stack Developer | MCA Graduate
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Building+Modern+Web+Applications;React.js+%7C+Node.js+%7C+Express.js;MongoDB+%7C+JavaScript+%7C+SQL](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+my+GitHub+Profile!;Building+Modern+Web+Applications;React.js+%7C+Node.js+%7C+Express.js;MongoDB+%7C+JavaScript+%7C+SQL)" alt="Typing SVG" /> \</p>
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Building+Modern+Web+Applications;React.js+%7C+Node.js+%7C+Express.js;MongoDB+%7C+JavaScript+%7C+SQL)
 
 ---
 
@@ -25,27 +26,19 @@ I enjoy working on both frontend and backend development, creating REST APIs, ma
 
 ### Frontend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind](https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind)" />
-\</p>
+![My Skills](https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind)
 
 ### Backend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" />
-\</p>
+![Backend](https://skillicons.dev/icons?i=nodejs,express)
 
 ### Database
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql](https://skillicons.dev/icons?i=mongodb,mysql)" />
-\</p>
+![Database](https://skillicons.dev/icons?i=mongodb,mysql)
 
 ### Tools & Technologies
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=vscode,postman,git,github,npm](https://skillicons.dev/icons?i=vscode,postman,git,github,npm)" />
-\</p>
+![Tools](https://skillicons.dev/icons?i=vscode,postman,git,github,npm)
 
 ---
 
@@ -59,7 +52,7 @@ Full Stack Application using React and Node.js.
 - Backend development using Node.js.
 - Full-stack application development.
 
-🔗 [View Repository](https://github.com/sabyasachipattnayak/FullStack_App)
+[View Repository](https://github.com/sabyasachipattnayak/FullStack_App)
 
 ### 2. Express MongoDB
 
@@ -71,20 +64,17 @@ Backend application built using Node.js, Express.js and MongoDB.
 - OTP verification.
 - Email integration.
 
-🔗 [View Repository](https://github.com/sabyasachipattnayak/express-mongodb)
+[View Repository](https://github.com/sabyasachipattnayak/express-mongodb)
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=sabyasachipattnayak&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=sabyasachipattnayak\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sabyasachipattnayak&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sabyasachipattnayak\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages" />
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sabyasachipattnayak&show_icons=true&theme=tokyonight)
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=sabyasachipattnayak&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=sabyasachipattnayak\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" />
-\</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sabyasachipattnayak&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=sabyasachipattnayak&theme=tokyonight)
 
 ---
 
@@ -101,22 +91,12 @@ Backend application built using Node.js, Express.js and MongoDB.
 
 ## 🤝 Connect With Me
 
-\<p>
-&#x20; \<a href="[https://www.linkedin.com/in/Sabyasachi-pattnayak/](https://www.linkedin.com/in/Sabyasachi-pattnayak/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/sabyasachipattnayak](https://github.com/sabyasachipattnayak)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-\</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/Sabyasachi-pattnayak/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/sabyasachipattnayak)
 
 ---
 
-\<p align="center">
-&#x20; \<b>💻 Keep Learning | Keep Building | Keep Growing 🚀\</b>
-\</p>
+**💻 Keep Learning | Keep Building | Keep Growing 🚀**
 
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my GitHub profile!
-\</p>
-
+⭐ Thanks for visiting my GitHub profile!
