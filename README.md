@@ -97,6 +97,12 @@ Backend application built using Node.js, Express.js and MongoDB.
 
 ---
 
-**💻 Keep Learning | Keep Building | Keep Growing 🚀**
 
-⭐ Thanks for visiting my GitHub profile!
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+GitHub+profile!;Hope+you+found+something+interesting!;Keep+Learning+%7C+Keep+Building+%F0%9F%9A%80" alt="Thanks for visiting" />
+</p>
+
+<p align="center">
+  <b>💻 Keep Learning | Keep Building | Keep Growing 🚀</b>
+</p>
+
