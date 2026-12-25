@@ -1,5 +1,7 @@
 
-# 👋 Hi, I'm Sabyasachi Pattnayak
+# 👨‍💻 Sabyasachi Pattnayak
+
+Building Ideas into Scalable Web Experiences 🚀
 
 ### 🚀 MERN Stack Developer | Full Stack Developer | MCA Graduate
 
