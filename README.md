@@ -5,8 +5,7 @@ Building Ideas into Scalable Web Experiences 🚀
 
 ### 🚀 MERN Stack Developer | Full Stack Developer | MCA Graduate
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Building+Modern+Web+Applications;React.js+%7C+Node.js+%7C+Express.js;MongoDB+%7C+JavaScript+%7C+SQL)
-
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+Profile!;Passionate+MERN+Stack+Developer;Turning+Ideas+Into+Real-World+Applications;Building+Modern+%26+Scalable+Web+Experiences;Problem+Solver+%7C+Lifelong+Learner;React.js+%7C+Node.js+%7C+Express.js;MongoDB+%7C+JavaScript+%7C+SQL)
 ---
 
 ## 💫 About Me
