@@ -23,24 +23,41 @@ I enjoy working on both frontend and backend development, creating REST APIs, ma
 - 🤝 Always interested in learning and building new things.
 
 ---
+ ## 🛠️ Technical Skills
 
-## 🛠️ Technical Skills
+### 🎨 Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind" />
+</p>
 
-### Frontend Development
+### ⚙️ Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
 
-![My Skills](https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind)
+### 🗄️ Database & Data Management
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+</p>
 
-### Backend Development
+### 🔐 Authentication & Security
+<p>
+  <img src="https://img.shields.io/badge/JWT-Authentication-black?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+  <img src="https://img.shields.io/badge/bcrypt-Password%20Hashing-4A90E2?style=for-the-badge" />
+</p>
 
-![Backend](https://skillicons.dev/icons?i=nodejs,express)
+### 🧰 Development Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+</p>
 
-### Database
-
-![Database](https://skillicons.dev/icons?i=mongodb,mysql)
-
-### Tools & Technologies
-
-![Tools](https://skillicons.dev/icons?i=vscode,postman,git,github,npm)
+### 💡 Core Concepts
+<p>
+  <img src="https://img.shields.io/badge/RESTful%20APIs-02569B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/CRUD%20Operations-2E8B57?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Async%20JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/OOP-6A5ACD?style=for-the-badge" />
+</p>
 
 ---
 
